@@ -120,8 +120,7 @@
       });
     } catch (error) {
       if (controls) setBusy(controls, false);
-      fail("Your agent isn't responding. If its session ended, start it again, " +
-           'then reload this page.');
+      fail("Your agent isn't responding. If its session ended, start it again.");
       return;
     }
     if (controls && controls.isConnected) setBusy(controls, false);
